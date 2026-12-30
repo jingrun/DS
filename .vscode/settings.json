@@ -1,0 +1,6 @@
+{
+    "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+    "c-cpp-compile-run.output-location": "${workspaceFolder}/out",
+    "workbench.colorTheme": "Default Light Modern",
+    "workbench.preferredDarkColorTheme": "Quiet Light"
+}
